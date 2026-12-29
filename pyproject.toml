@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foundry-actor-lint"
+version = "0.1.0"
+description = "Zero-dependency Python CLI validator for Foundry VTT dnd5e Actor & Item JSON exports (FAL001-FAL006)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+foundry-actor-lint = "foundry_actor_lint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
